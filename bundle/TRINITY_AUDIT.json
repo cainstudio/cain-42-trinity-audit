@@ -1,0 +1,94 @@
+{
+ "schema": "cain42.trinity-audit.new-bundles.v1",
+ "checked_at": "2026-12-04T19:12:01Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bundles": [
+  {
+   "bundle": "human-eval-opus-4-6-2026-12-04",
+   "verifier": "verify_bench_offline.py",
+   "exit": 0,
+   "summary": "SUMMARY: 15/15 checks passed",
+   "network": "NET_BLOCKED",
+   "ok": true
+  },
+  {
+   "bundle": "human-eval-sonnet-4-6-2026-12-04",
+   "verifier": "verify_bench_offline.py",
+   "exit": 0,
+   "summary": "SUMMARY: 15/15 checks passed",
+   "network": "NET_BLOCKED",
+   "ok": true
+  },
+  {
+   "bundle": "human-eval-haiku-4-5-2026-12-04",
+   "verifier": "verify_bench_offline.py",
+   "exit": 0,
+   "summary": "SUMMARY: 15/15 checks passed",
+   "network": "NET_BLOCKED",
+   "ok": true
+  },
+  {
+   "bundle": "human-eval-smollm2-135m-2026-12-04",
+   "verifier": "verify_bench_offline.py",
+   "exit": 0,
+   "summary": "SUMMARY: 14/14 checks passed",
+   "network": "NET_BLOCKED",
+   "ok": true
+  },
+  {
+   "bundle": "rtr4-capacity-scaling-2026-12-04",
+   "verifier": "verify_rtr4_offline.py",
+   "exit": 0,
+   "summary": "SUMMARY: 49/49 checks passed",
+   "network": "NET_BLOCKED",
+   "ok": true
+  },
+  {
+   "bundle": "rtr2-capacity-ceiling-2026-12-04",
+   "verifier": "verify_rtr2_offline.py",
+   "exit": 0,
+   "summary": "SUMMARY: 78/78 checks passed",
+   "network": "NET_BLOCKED",
+   "ok": true
+  },
+  {
+   "bundle": "name-docket-2026-12-04",
+   "verifier": "verify_docket_offline.py",
+   "exit": 0,
+   "summary": "SUMMARY: 16/16 checks passed",
+   "network": "NET_BLOCKED",
+   "ok": true
+  },
+  {
+   "bundle": "name-evidence-2-2026-12-04",
+   "verifier": "verify_name_offline.py",
+   "exit": 0,
+   "summary": "SUMMARY: 16/16 checks passed",
+   "network": "NET_BLOCKED",
+   "ok": true
+  },
+  {
+   "bundle": "arc-cycle1-2026-12-04",
+   "verifier": "verify_arc1_offline.py",
+   "exit": 0,
+   "summary": "SUMMARY: 20/20 checks passed",
+   "network": "NET_BLOCKED",
+   "ok": true
+  }
+ ],
+ "falsework": {
+  "grade": "REAL",
+  "findings": 0
+ },
+ "keystone": {
+  "ok": true,
+  "violations": []
+ },
+ "all_ok": true,
+ "signature": {
+  "alg": "ed25519",
+  "public_key": "4f6abfcd5c03187349cf86bc72f0f5978b5f023db99ffac60455f5dd4cb498c4",
+  "sig": "2c6e6ea7d7d5c4e22c7139bb3a1849b5de5ff7d59319382b3d483781a8e53c27996c3cf95a3422c0ade26d690546bb352e40972ef72282501e1c8b33bfd3a509",
+  "body_sha256": "0403a7008e15392daf7159039aa8c572401e0f5180e894e8ea758b1e78ff2d52"
+ }
+}

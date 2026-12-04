@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.signature.v1",
+ "algorithm": "ed25519",
+ "bundle_name": "trinity-audit-new-bundles-2026-12-04",
+ "merkle_root": "f18469280cddfe8aa79fd6ea7f538125027fecc8817fb8355935ef90c24e5d05",
+ "manifest_sha256": "91700f20738749da5882f91371e59913217c54e9f38c4a06c45fc93a9e27e1e2",
+ "public_key": "4f6abfcd5c03187349cf86bc72f0f5978b5f023db99ffac60455f5dd4cb498c4",
+ "signature": "36ee66635061b9c2b4c7b4b22dad0b8af8a352128a63b0838121b5463bff63c8951ec97698d16a3260605f431bc078c1c4496a4aa1ef6dd067f73a3cf418a50b",
+ "signed_at": "2026-12-04T19:12:01Z"
+}

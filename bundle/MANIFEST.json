@@ -1,0 +1,9 @@
+{
+ "schema": "cain42.trinity-audit.manifest.v1",
+ "bundle_name": "trinity-audit-new-bundles-2026-12-04",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "files": {
+  "README.md": "b0fec0a4bdcb1619cf3f90c01ff8bed8f38eea05f3f602c69e384faa1f882c87",
+  "TRINITY_AUDIT.json": "b4db5ef64706b8f3dba0821e46ca87a3ff4fa294057e880ba949f28427cbd47b"
+ }
+}
